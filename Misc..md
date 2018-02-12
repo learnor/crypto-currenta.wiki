@@ -1,1 +1,0 @@
-API source: https://www.cryptocompare.com
